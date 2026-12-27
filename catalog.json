@@ -1,0 +1,563 @@
+{
+  "verified": "2026-12-27",
+  "city": "Могилёв",
+  "country": "Беларусь",
+  "currency": "BYN",
+  "note": "Справочные данные с открытых страниц. Возраст и класс заданы включительно. Условия и наличие мест уточняйте у клуба. Отсутствие цены не означает бесплатное занятие.",
+  "club": {
+    "name": "Прознание",
+    "address": "Беларусь, Могилёв, пер. Пожарный, 19",
+    "url": "https://proznanie.club/proznanie/",
+    "it": "https://proznanie.club/proznanie_it/",
+    "contacts": "https://proznanie.club/contacts/",
+    "courses": [
+      {
+        "name": "Robocraft",
+        "topic": "IT и робототехника",
+        "description": "Собрать из LEGO героя Minecraft и запрограммировать реакцию на движение ладони.",
+        "url": "https://proznanie.club/robocraft/",
+        "age_years": [
+          6,
+          8
+        ],
+        "school_grade": [
+          1,
+          2
+        ],
+        "minutes": 90,
+        "sessions": 18,
+        "trial_BYN": 15
+      },
+      {
+        "name": "Minecraft инженеры",
+        "topic": "IT и робототехника",
+        "description": "Управлять погодой на острове и построить свой парк с помощью команд. Можно начать с нуля.",
+        "url": "https://proznanie.club/minecraft-engineers/",
+        "age_years": [
+          7,
+          8
+        ],
+        "school_grade": [
+          2,
+          2
+        ],
+        "minutes": 90,
+        "sessions": 18,
+        "trial_BYN": 15
+      },
+      {
+        "name": "Minecraft и основы ИИ",
+        "topic": "IT и робототехника",
+        "description": "Запрограммировать стройку деревни, разобраться в циклах и условиях.",
+        "url": "https://proznanie.club/course/minecraft-vvedenie-v-ii/",
+        "age_years": [
+          8,
+          10
+        ]
+      },
+      {
+        "name": "Архитектор уровней в Roblox Studio",
+        "topic": "IT и робототехника",
+        "description": "Построить мост и проверить, сможет ли другой игрок пройти по нему. Можно начать с нуля.",
+        "url": "https://proznanie.club/roblox-studio-levels/",
+        "age_years": [
+          8,
+          10
+        ],
+        "school_grade": [
+          3,
+          4
+        ],
+        "minutes": 90,
+        "trial_BYN": 15
+      },
+      {
+        "name": "Создание игр в Roblox Studio",
+        "topic": "IT и робототехника",
+        "description": "Придумать правила и героев, запрограммировать поведение объектов в игре.",
+        "url": "https://proznanie.club/course/sozdanie-igr-v-roblox/",
+        "age_years": [
+          8,
+          12
+        ]
+      },
+      {
+        "name": "Вайбкодинг Junior",
+        "topic": "IT и робототехника",
+        "description": "Придумать квест в Roblox Studio и научиться проверять код, который предложил ИИ.",
+        "url": "https://proznanie.club/vibecoding/",
+        "school_grade": [
+          4,
+          5
+        ]
+      },
+      {
+        "name": "Вайбкодинг Middle",
+        "topic": "IT и робототехника",
+        "description": "Сделать игру, сайт для семьи и школьную презентацию с помощью ИИ.",
+        "url": "https://proznanie.club/vibecoding/",
+        "school_grade": [
+          5,
+          6
+        ]
+      },
+      {
+        "name": "Вайбкодинг Senior",
+        "topic": "IT и робототехника",
+        "description": "Разработать стратегию на Марсе и семейный планировщик, защитить проект.",
+        "url": "https://proznanie.club/vibecoding/",
+        "school_grade": [
+          7,
+          9
+        ]
+      },
+      {
+        "name": "Цифровой рисунок",
+        "topic": "IT и робототехника",
+        "description": "Рисовать на планшете, работать с цветом и светом.",
+        "url": "https://proznanie.club/course/hudozhnik-kompyuternoy-grafiki/",
+        "age_years": [
+          9,
+          17
+        ]
+      },
+      {
+        "name": "3D-моделирование в Blender",
+        "topic": "IT и робототехника",
+        "description": "Создавать объёмные модели и анимацию.",
+        "url": "https://proznanie.club/course/3d-modelirovanie-v-blender/",
+        "age_years": [
+          10,
+          14
+        ]
+      },
+      {
+        "name": "Создание игр на Unity",
+        "topic": "IT и робототехника",
+        "description": "Проектировать игры на движке Unity.",
+        "url": "https://proznanie.club/course/sozdanie-igr-na-unity/",
+        "age_years": [
+          11,
+          16
+        ]
+      },
+      {
+        "name": "Программирование на Python",
+        "topic": "IT и робототехника",
+        "description": "Писать программы на Python.",
+        "url": "https://proznanie.club/course/izuchenie-yazyka-programmirovaniya-python/",
+        "age_years": [
+          13,
+          14
+        ]
+      },
+      {
+        "name": "Нейромалыш",
+        "topic": "Подготовка и развитие",
+        "description": "Первые занятия для малышей на движение и внимание.",
+        "url": "https://proznanie.club/course/rannee-razvitie-detey-2-3-let-mogilev/",
+        "preschool": true,
+        "age_years": [
+          2,
+          3
+        ]
+      },
+      {
+        "name": "Почемучка",
+        "topic": "Подготовка и развитие",
+        "description": "Знакомиться с окружающим миром через игры.",
+        "url": "https://proznanie.club/course/pochemuchka-razvivayushchie-zanyatiya-3-4-goda/",
+        "preschool": true,
+        "age_years": [
+          3,
+          4
+        ]
+      },
+      {
+        "name": "Хочу всё знать",
+        "topic": "Подготовка и развитие",
+        "description": "Подготовиться к школе в группе дошкольников.",
+        "url": "https://proznanie.club/course/hochu-vsyo-znat-podgotovka-k-shkole-mogilev/",
+        "preschool": true,
+        "age_years": [
+          4,
+          6
+        ],
+        "trial_BYN": 15
+      },
+      {
+        "name": "Живая азбука",
+        "topic": "Подготовка и развитие",
+        "description": "Знакомиться со звуками и буквами, учиться читать.",
+        "url": "https://proznanie.club/course/zhivaya-azbuka-obuchenie-chteniyu/",
+        "preschool": true,
+        "age_years": [
+          4,
+          6
+        ]
+      },
+      {
+        "name": "Нейрогимнастика",
+        "topic": "Подготовка и развитие",
+        "description": "Выполнять игровые задания на координацию и внимание.",
+        "url": "https://proznanie.club/course/neyrogimnastika-2/",
+        "preschool": true,
+        "age_years": [
+          4,
+          6
+        ]
+      },
+      {
+        "name": "Пескография для дошкольников",
+        "topic": "Творчество",
+        "description": "Рисовать песком.",
+        "url": "https://proznanie.club/course/peskografiya-dlya-detey-4-6-let-v-mogilyove/",
+        "preschool": true,
+        "age_years": [
+          4,
+          6
+        ]
+      },
+      {
+        "name": "Пескография для первоклассников",
+        "topic": "Творчество",
+        "description": "Создавать рисунки из песка.",
+        "url": "https://proznanie.club/course/peskografiya/",
+        "school_grade": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Арт-студия",
+        "topic": "Творчество",
+        "description": "Рисование для дошкольников.",
+        "url": "https://proznanie.club/course/art-studiya-risovanie-dlya-doshkolnikov/",
+        "preschool": true,
+        "age_years": [
+          4,
+          6
+        ]
+      },
+      {
+        "name": "Рисование для школьников",
+        "topic": "Творчество",
+        "description": "Рисовать в группе учеников начальной школы.",
+        "url": "https://proznanie.club/course/risovanie-dlya-shkolnikov-mogilev/",
+        "school_grade": [
+          1,
+          4
+        ]
+      },
+      {
+        "name": "Лепка из природной глины",
+        "topic": "Творчество",
+        "description": "Создавать объёмные работы из глины.",
+        "url": "https://proznanie.club/course/lepka-iz-prirodnoy-gliny/",
+        "age_years": [
+          4,
+          7
+        ],
+        "trial_BYN": 15
+      },
+      {
+        "name": "Лепка из глины для школьников",
+        "topic": "Творчество",
+        "description": "Лепить из природной глины.",
+        "url": "https://proznanie.club/course/lepka-iz-gliny-dlya-shkolnikov/",
+        "age_years": [
+          8,
+          12
+        ],
+        "trial_BYN": 15
+      },
+      {
+        "name": "Скульптурная лепка",
+        "topic": "Творчество",
+        "description": "Работать с формой и объёмом в природной глине.",
+        "url": "https://proznanie.club/course/skulpturnaya-lepka-iz-prirodnoy-gliny/",
+        "school_grade": [
+          5,
+          8
+        ]
+      },
+      {
+        "name": "Лепка из полимерной глины",
+        "topic": "Творчество",
+        "description": "Создавать небольшие изделия из полимерной глины.",
+        "url": "https://proznanie.club/course/lepka-iz-polimernoy-gliny/",
+        "school_grade": [
+          1,
+          4
+        ]
+      },
+      {
+        "name": "Мир логики",
+        "topic": "Наука и математика",
+        "description": "Учиться считать и сравнивать в игре.",
+        "url": "https://proznanie.club/course/mir-logiki-kurs-matematiki-dlya-doshkolnikov/",
+        "preschool": true,
+        "age_years": [
+          4,
+          6
+        ]
+      },
+      {
+        "name": "Мир научных открытий",
+        "topic": "Наука и математика",
+        "description": "Знакомиться с наукой на практических занятиях.",
+        "url": "https://proznanie.club/course/mir-nauchnyh-otkrytiy/",
+        "school_grade": [
+          3,
+          4
+        ]
+      },
+      {
+        "name": "Клуб математической стратегии",
+        "topic": "Наука и математика",
+        "description": "Решать математические задачи и выбирать стратегию.",
+        "url": "https://proznanie.club/course/klub-matematicheskoy-strategii-2/",
+        "school_grade": [
+          5,
+          9
+        ]
+      },
+      {
+        "name": "Взросление. Девочки",
+        "topic": "Общение и финансы",
+        "description": "Занятия для девочек о взрослении.",
+        "url": "https://proznanie.club/course/vzroslenie-devochki/",
+        "age_years": [
+          10,
+          14
+        ],
+        "school_grade": [
+          5,
+          7
+        ]
+      },
+      {
+        "name": "Английский язык",
+        "topic": "Языки и письмо",
+        "description": "Учиться говорить и понимать речь на английском.",
+        "url": "https://proznanie.club/course/angliyskiy-dlya-detey-mogilev/",
+        "school_grade": [
+          1,
+          4
+        ]
+      },
+      {
+        "name": "7 навыков уверенных детей",
+        "topic": "Общение и финансы",
+        "description": "Тренировать навыки общения в группе.",
+        "url": "https://proznanie.club/course/7-navykov-uverennyh-detey/",
+        "school_grade": [
+          1,
+          4
+        ]
+      },
+      {
+        "name": "Финансовая грамотность",
+        "topic": "Общение и финансы",
+        "description": "Планировать расходы и учиться обращаться с деньгами.",
+        "url": "https://proznanie.club/course/finansovaya-gramotnost/",
+        "school_grade": [
+          1,
+          4
+        ]
+      },
+      {
+        "name": "Каллиграфия",
+        "topic": "Языки и письмо",
+        "description": "Работать над почерком.",
+        "url": "https://proznanie.club/course/kalligrafiya-dlya-detey-mogilev/",
+        "school_grade": [
+          1,
+          4
+        ]
+      },
+      {
+        "name": "Английский язык",
+        "topic": "Языки и письмо",
+        "description": "Учиться говорить и понимать речь на английском.",
+        "url": "https://proznanie.club/course/angliyskiy-yazyk-2/",
+        "school_grade": [
+          5,
+          9
+        ]
+      },
+      {
+        "name": "7 навыков уверенных детей",
+        "topic": "Общение и финансы",
+        "description": "Тренировать навыки общения в группе.",
+        "url": "https://proznanie.club/course/7-navykov-uverennyh-detey-2/",
+        "school_grade": [
+          5,
+          9
+        ]
+      },
+      {
+        "name": "Финансовая грамотность",
+        "topic": "Общение и финансы",
+        "description": "Планировать расходы и учиться обращаться с деньгами.",
+        "url": "https://proznanie.club/course/finansovaya-gramotnost-2/",
+        "school_grade": [
+          5,
+          9
+        ]
+      },
+      {
+        "name": "Каллиграфия",
+        "topic": "Языки и письмо",
+        "description": "Работать над почерком.",
+        "url": "https://proznanie.club/course/kalligrafiya-2/",
+        "school_grade": [
+          5,
+          9
+        ]
+      },
+      {
+        "name": "Английский язык",
+        "topic": "Языки и письмо",
+        "description": "Учиться говорить и понимать речь на английском.",
+        "url": "https://proznanie.club/course/angliyskiy-yazyk-3/",
+        "school_grade": [
+          10,
+          11
+        ]
+      },
+      {
+        "name": "7 навыков уверенных детей",
+        "topic": "Общение и финансы",
+        "description": "Тренировать навыки общения в группе.",
+        "url": "https://proznanie.club/course/7-navykov-uverennyh-detey-3/",
+        "school_grade": [
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Финансовая грамотность",
+        "topic": "Общение и финансы",
+        "description": "Планировать расходы и учиться обращаться с деньгами.",
+        "url": "https://proznanie.club/course/finansovaya-gramotnost-3/",
+        "school_grade": [
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  "studio": {
+    "name": "Детали",
+    "address": "Беларусь, Могилёв, пер. Пожарный, 3Б, 3-й этаж",
+    "url": "https://proznanie.club/detali/",
+    "rates": {
+      "currency": "BYN",
+      "basis": "за всю компанию",
+      "venue_max_people": 20,
+      "area_m2": 80,
+      "rental": {
+        "min_hours": 2,
+        "mon_thu_per_hour": 85,
+        "fri_sun_per_hour": 100
+      },
+      "birthday": {
+        "min_age": 7,
+        "package_max_people": 12,
+        "hours": 3,
+        "from_price": 700,
+        "host_extra": 300
+      },
+      "workshop": {
+        "max_people": 12,
+        "hours": 3,
+        "from_price": 500,
+        "includes": "Зал, занятие для своей компании, базовое украшение и координатор.",
+        "themes": [
+          {
+            "name": "Лепка из глины",
+            "up_to_6": 700,
+            "up_to_12": 800
+          },
+          {
+            "name": "Ваза с лимонами",
+            "up_to_6": 700,
+            "up_to_12": 800
+          },
+          {
+            "name": "Текстурная паста",
+            "up_to_6": 700,
+            "up_to_12": 800
+          },
+          {
+            "name": "Флористика на кензане",
+            "up_to_6": 700,
+            "up_to_12": [
+              900,
+              1000
+            ]
+          },
+          {
+            "name": "Полимерная глина",
+            "up_to_6": 600,
+            "up_to_12": 700
+          },
+          {
+            "name": "Макраме",
+            "up_to_6": 500,
+            "up_to_12": 700
+          }
+        ]
+      },
+      "holiday": {
+        "start": "2026-12-10",
+        "end": "2026-12-31",
+        "min_hours": 3,
+        "mon_thu_per_hour": 170,
+        "fri_sat_per_hour": 210,
+        "sun": "Детская программа. Свободная аренда не рассчитывается.",
+        "workshop_from": 1000,
+        "birthday_from": 1400
+      },
+      "source": "https://proznanie.club/detali/den-rozhdeniya/"
+    },
+    "certificate": {
+      "from_BYN": 50,
+      "url": "https://proznanie.club/detali/sertifikat/"
+    },
+    "corporate": {
+      "url": "https://proznanie.club/detali/korporativ/",
+      "note": "Отдельные условия для корпоративов. Уточните дату и стоимость у организатора."
+    },
+    "dog_party": {
+      "url": "https://proznanie.club/detali/pesel/",
+      "options": [
+        {
+          "name": "Только именинник",
+          "dogs": 1,
+          "max_people": 8,
+          "minutes": 150,
+          "group_BYN": 750
+        },
+        {
+          "name": "Своя стая",
+          "dogs": 2,
+          "max_people": 12,
+          "minutes": 150,
+          "group_BYN": 1250
+        },
+        {
+          "name": "Кружка с песелем",
+          "dogs": [
+            1,
+            2
+          ],
+          "max_people": 12,
+          "minutes": 180,
+          "group_BYN": 1550
+        }
+      ]
+    }
+  }
+}
